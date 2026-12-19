@@ -1,0 +1,51 @@
+FINOT INITIATIVE — GITHUB PAGES PACKAGE
+======================================
+
+This package is arranged for your existing GitHub Pages setting:
+  Branch: main
+  Folder: /docs
+
+IMPORTANT: Do not upload this ZIP file itself to GitHub.
+
+WHAT IS INCLUDED
+----------------
+docs/index.html     Complete, bundled static admissions experience
+docs/finot.svg      Finot emblem used by the website
+docs/umbrella.svg   Finot community umbrella emblem
+docs/community.jpg  Community image used by the website
+
+INSTALL INTO YOUR EXISTING REPOSITORY
+-------------------------------------
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository: NT-12354/FINOT-UPDATE.
+3. Go to the repository ROOT (the page showing Code, Issues, Actions, etc.).
+4. Open the root-level docs folder. It must be directly under FINOT-UPDATE,
+   not inside "cinematic-admissions-experience-website (1)".
+5. If that root-level docs folder does not exist, create it first by using
+   Add file > Create new file and entering docs/.gitkeep, then commit.
+6. Inside the root-level docs folder, choose Add file > Upload files.
+7. From the extracted package's docs folder, upload these FOUR files:
+      index.html
+      finot.svg
+      umbrella.svg
+      community.jpg
+8. Commit the upload to the main branch.
+9. Keep GitHub Settings > Pages set to:
+      Source: Deploy from a branch
+      Branch: main
+      Folder: /docs
+10. After GitHub Pages publishes the commit, open:
+      https://nt-12354.github.io/FINOT-UPDATE/
+   Hard-refresh the page with Ctrl+Shift+R if an older page is cached.
+
+DO NOT put the docs folder inside another project folder. The correct path is:
+  FINOT-UPDATE/docs/index.html
+
+GITHUB PAGES LIMITATIONS
+------------------------
+GitHub Pages is static hosting and cannot run the Express server included in
+ the original development project. This package uses the built-in static
+fallback: full-name checks are performed in the browser using one-way hashes,
+and the acceptance PDF is generated in the browser. Full-name-only matching
+is a simple access gate, not strong authentication. Do not use it to protect
+sensitive personal information.

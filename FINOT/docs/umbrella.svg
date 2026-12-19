@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" role="img" aria-label="Finot community umbrella emblem">
+  <title>Finot Initiative Umbrella Emblem</title>
+  <text x="450" y="176" text-anchor="middle" fill="#050505" font-family="Noto Sans Ethiopic, Abyssinica SIL, Nyala, sans-serif" font-size="154" font-weight="900" letter-spacing="10">ነህምያ</text>
+  <defs>
+    <clipPath id="canopy"><path d="M112 574a338 338 0 0 1 676 0Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#canopy)">
+    <rect x="100" y="225" width="700" height="370" fill="#078d4d"/>
+    <path fill="#f32635" d="M332 220h166v128c-50-35-98 24-58 62H332z"/>
+    <path fill="#087fe0" d="M498 348h160v115H548c39-39-12-88-50-52z"/>
+    <path fill="#ffdf18" d="M420 423h130v88H420c36-30-33-73 0-88z"/>
+    <path fill="#f32635" d="M115 470h180v105H115z"/>
+    <path fill="#ffdf18" d="M240 494h115v91H240c30-31-28-65 0-91z"/>
+    <path fill="#087fe0" d="M585 455h205v130H585z"/>
+    <path fill="#078d4d" d="M645 245h160v190H645z"/>
+    <g fill="none" stroke="#071d39" stroke-width="10" opacity=".18">
+      <path d="M332 348c-55-37-55 65 0 28v70c-52-36-52 65 0 29"/>
+      <path d="M498 348c52-37 52 65 0 28v47c-48-34-48 60 0 27"/>
+      <path d="M420 423c-45-30-45 58 0 28v40c-42-27-42 52 0 25"/>
+    </g>
+  </g>
+  <path d="M112 574a338 338 0 0 1 676 0" fill="none" stroke="#09244a" stroke-width="5"/>
+  <path fill="#f12635" stroke="#fffaf0" stroke-width="12" stroke-linejoin="round" d="M111 574q56-103 113 0 56-103 113 0 56-103 113 0 56-103 113 0 56-103 113 0Z"/>
+  <path d="M438 548h25v283q0 66-51 66-43 0-43-42" fill="none" stroke="#0962ad" stroke-width="23" stroke-linecap="round"/>
+  <text x="450" y="842" text-anchor="middle" fill="#030303" font-family="Arial Narrow, Impact, sans-serif" font-size="137" font-weight="900" letter-spacing="-7" textLength="744" lengthAdjust="spacingAndGlyphs">NEHEMIAH</text>
+</svg>
